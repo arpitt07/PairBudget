@@ -24,7 +24,7 @@ focused on helping small businesses adopt AI end-to-end.
 
 ## Next steps (planned)
 
-- [ ] Apply to the OCI Digital Adoption Consultant roster (DMAP Stream 1)
-- [ ] Define the productized entry offer (AI readiness assessment) and pricing
-- [ ] Pick 2 beachhead verticals and build one case study in each
-- [ ] One-pager + outreach list for 5 BIAs and 2 BNI chapter visits
+- [ ] Confirm the DMAP funding path with an OCI BDM (the general Digital Adoption Consultant roster is currently closed — partner with a rostered DAC or seek per-client BDM approval; don't treat DMAP as a guaranteed pipeline)
+- [ ] Define the productized entry offer (Clinic Operations Audit) and published pricing
+- [ ] Commit to ONE beachhead vertical (vet clinics) through Gate 2; add a second only after 2 case studies
+- [ ] One-pager + outreach list for first verified-independent clinics

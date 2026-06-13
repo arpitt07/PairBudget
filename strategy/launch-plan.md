@@ -29,7 +29,7 @@ Every decision below traces back to one of these. Treat this table as the consti
 
 ## 2. Strategic decisions (lock these before anything else)
 
-**Niche:** Independent veterinary clinics in the GTA (~450–650 addressable), with allied-health clinics (dental/physio/optometry) as the planned second vertical — same playbook, same demo assets. Rationale: acute measurable pain, owner-operated buyers, mature-but-fragmented tooling, compliance moat (CVO/PIPEDA), and corporates can't serve them.
+**Niche:** Independent veterinary clinics in the GTA (~400–600 addressable, low-confidence estimate — verify the CVO facility base), with allied-health clinics (dental/physio/optometry) as the planned second vertical *added only after 2 vet case studies* — same playbook, same demo assets. Rationale: acute measurable pain, owner-operated buyers, mature-but-fragmented tooling, compliance moat (CVO/PIPEDA), and corporates can't serve them.
 
 **Positioning statement (internal):**
 > For independent veterinary clinic owners in the GTA who are losing revenue to missed calls and losing evenings to charting, [BUSINESS NAME] is an AI operations consultancy that implements and *measures* working automation — unlike tool vendors who sell software and leave, or generalist AI agencies that don't know a SOAP note from a spay recall.
@@ -38,7 +38,7 @@ Every decision below traces back to one of these. Treat this table as the consti
 1. **Entry: "Clinic Operations Audit"** — CAD $2,500 fixed, 2–3 weeks
 2. **Core: "Front Desk Recovery System"** — CAD $7,500–15,000 fixed, 4–6 weeks
 3. **Recurring: "Fractional AI Lead" retainer** — CAD $1,500–3,500/mo
-4. **Later (month 6+):** group workshops via OVMA/BIAs (paid marketing), DMAP-funded adoption plans once on the OCI roster
+4. **Later (month 6+):** group workshops via OVMA/BIAs (paid marketing); DMAP-funded adoption plans *if* a roster path opens (see §6 — the roster is currently closed)
 
 **Pricing principles:** published prices (a proven differentiator locally — almost no competitor does it); 50% deposit; never free — the $0 version of the audit is a 20-minute self-assessment scorecard used as a lead magnet *later*, in the marketing phase.
 
@@ -85,7 +85,9 @@ Monitoring and tuning, monthly metrics report, staff refreshers, quarterly compl
 ### Cold outreach (email/voicemail to clinic owners — sells the audit, not AI)
 > Subject: missed calls at [Clinic Name]
 >
-> Dr. [Name] — most independent clinics I audit in the GTA are missing 1 in 4 inbound calls, mostly between 2–5pm, and most of those callers never call back. I run a 2-week audit that puts a number on it for your clinic — your lines, your data, not industry stats — plus how many hours your DVMs spend charting after close. Fixed fee $2,500; if I can't find more than that in recoverable revenue, it's credited to future work. 15 minutes this week to see if it's worth it?
+> Dr. [Name] — most independent clinics have no idea how many inbound calls they miss during the afternoon rush, and the callers who slip through usually don't try again — that's booked revenue walking out the door. I run a 2-week audit that puts a real number on it *for your clinic* — measured on your own lines, not industry averages — plus how many hours your DVMs lose to charting after close. Fixed fee $2,500; if I can't find more than that in recoverable revenue, it's credited to future work. 15 minutes this week to see if it's worth it?
+
+*(Integrity rule baked in: until you have run real audits, never imply you have — "clinics I audit," "I usually find," a specific "1 in 4." Sell the **unknown** and your ability to **measure** it. Vendor missed-call stats are background for you, never quoted to the client as fact.)*
 
 ### Discovery call structure (30 min)
 1. **Their numbers first (15 min):** "Walk me through yesterday at the front desk." How many rings before pickup at 3pm? Who answers when both receptionists are with clients? When did you last chart at home? What do you pay for PetDesk/answering service/PIMS modules?
@@ -141,7 +143,7 @@ Monitoring and tuning, monthly metrics report, staff refreshers, quarterly compl
 - [ ] Mutual NDA for discovery conversations
 
 **Pipeline-enabling admin (week 2–4):**
-- [ ] **Apply to the OCI Digital Adoption Consultant roster** (DMAP Stream 1) — longest lead time, highest leverage; start immediately [verify current intake with an OCI BDM]
+- [ ] **Get into the DMAP funding channel** (DMAP Stream 1) — longest lead time, high leverage, but **the general Digital Adoption Consultant roster is currently closed to new applications** (as of mid-2026; confirm on the OCI DCC vendor-registration page). Three live paths in, in order of effort: (a) **partner with an already-rostered DAC** and co-deliver; (b) have a specific client request **BDM approval to use you as an outside consultant** for their DMAP plan; (c) **don't make DMAP a hard dependency** — the audit/implementation offer must stand on its own ROI, with DMAP as upside if a client qualifies. Treat this as "a funding path I help clients access," not "my guaranteed pipeline."
 - [ ] One-page website: the offer, published prices, the guarantee, your face, booking link. No blog yet
 - [ ] LinkedIn profile rewritten to the positioning; Google Business Profile
 - [ ] CRM = a spreadsheet until 50 prospects; prospect list of 50 *verified-independent* clinics (CVO facility register × CBC ownership table)
@@ -165,9 +167,9 @@ Monitoring and tuning, monthly metrics report, staff refreshers, quarterly compl
 
 | Weeks | Track A (market) | Track B (foundation) | Gate |
 |---|---|---|---|
-| 1–3 | 8–10 validation interviews; prospect list of 50 | Incorporate, bank, insurance quotes, OCI roster application, MSA to lawyer | **G1: pain confirmed** |
+| 1–3 | 8–10 validation interviews; prospect list of 50 | Incorporate, bank, insurance quotes, contact OCI BDM re: DMAP path, MSA to lawyer | **G1: pain confirmed** |
 | 3–8 | Sell + deliver 2–3 founder-priced audits | Audit toolkit, demo, compliance pack, website one-pager | **G2: strangers paid** |
 | 8–14 | Deliver implementation #1; sign first retainer; write 2 case studies | Vendor bench notes; refine SOW from real friction | **G3: measured proof** |
-| 14+ | **Marketing begins** (BIA workshops, OVMA talk pitches, LinkedIn cadence, SBEC) | DMAP offers once rostered | — |
+| 14+ | **Marketing begins** (BIA workshops, OVMA talk pitches, LinkedIn cadence, SBEC) | Add DMAP-funded offers if/when a roster path opens | — |
 
 The discipline that makes this work: **each gate is a real decision point with a pre-written fail action — not a formality.** Most early failures are gate-skipping: marketing before proof, proof before payment, payment before pain.

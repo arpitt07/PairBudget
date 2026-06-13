@@ -21,16 +21,20 @@ appetite for efficiency, less loose budget.
 
 ## 2. The addressable market
 
-- Ontario has **~1,700 veterinary practices across ~2,400 CVO-accredited facilities**
-  (regulator data — high confidence). Pro-rating by population puts roughly **700–900
-  facilities in the GTA**.
+- Ontario has **over 1,700 CVO-accredited veterinary facilities** (CVO accreditation page).
+  *(An earlier draft said "~1,700 practices across ~2,400 facilities" — the current CVO
+  public page supports "over 1,700 accredited facilities"; confirm the exact practice-vs-facility
+  split directly with CVO before using a precise number.)* Pro-rating by population (~45% of
+  Ontario) puts very roughly **600–800 facilities in the GTA**.
 - **Consolidation:** six corporations own/co-own 20%+ of Canadian clinics and more than
   half of emergency/specialty hospitals (CBC Marketplace, Jan 2025). The big three —
   VetStrategy (IVC Evidensia), VCA Canada (Mars), NVA (JAB) — own 600+ clinics and
   concentrate in urban Ontario. **They do not rebrand acquisitions**, so a corporate clinic
   looks independent from the street.
-- Estimated **addressable independent pool in the GTA: ~450–650 clinics** (low-medium
-  confidence — inferred, no direct count exists). Clean every prospect list against
+- Estimated **addressable independent pool in the GTA: roughly ~400–600 clinics** (low
+  confidence — inferred from the facility count minus ~20–35% corporate ownership; no direct
+  count exists, and the facility base itself needs CVO confirmation). Even at the low end this
+  is a multi-year pipeline for a solo consultant. Clean every prospect list against
   [CBC's searchable ownership table](https://www.cbc.ca/news/marketplace/use-our-searchable-table-to-find-out-who-owns-or-co-owns-your-veterinary-clinic-1.7436977).
 - **Typical buyer profile:** 1–3 DVMs + 4–12 support staff, roughly $1–2M revenue
   (~$550K/FTE vet), 10–15% margins, owner-operator doubling as IT/ops manager, legacy
@@ -111,8 +115,10 @@ everywhere), basic online booking, generic ChatGPT coaching.
    pet boarding, physio/chiro for the same playbook).
 
 **Funding angle:** independent clinics are Ontario for-profit incorporated businesses with
-1–499 employees — on its face **DMAP-eligible** (50% up to $15K for the adoption plan).
-[Verify professional-corporation eligibility with an OCI BDM before pitching it.]
+1–499 employees — on its face **DMAP-eligible** (50% up to $15K for the adoption plan). But
+note the DMAP consultant roster is currently closed (see market-research §6): you'd access this
+via a rostered partner or per-client BDM approval, not by quoting it as a sure thing.
+[Verify professional-corporation eligibility *and the current roster path* with an OCI BDM before pitching it.]
 
 ## 7. How to find them
 
